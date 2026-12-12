@@ -1,7 +1,7 @@
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4d64,100:1fa37a&height=190&section=header&text=Davi&fontSize=56&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20de%20software&descSize=18&descAlignY=58" />
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=1FA37A&center=true&vCenter=true&width=520&lines=Sites+e+aplica%C3%A7%C3%B5es+web;Programas+para+Windows+e+Android;investMENTA%3A+a%C3%A7%C3%B5es+da+B3+e+dividendos;Python+%C2%B7+C%23+%C2%B7+JavaScript+%C2%B7+C%2B%2B" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=1FA37A&center=true&vCenter=true&width=520&lines=Sites+e+aplica%C3%A7%C3%B5es+web;Automa%C3%A7%C3%A3o+de+tarefas;Programas+para+Windows+e+Android;investMENTA%3A+a%C3%A7%C3%B5es+da+B3+e+dividendos;Python+%C2%B7+C%23+%C2%B7+JavaScript+%C2%B7+C%2B%2B" />
 </p>
 
 <p align="center">
@@ -15,6 +15,8 @@
 
 Faço sites, aplicações web e programas para Windows e Android. Muitos deles nasceram de problemas que eu mesmo tinha, como acompanhar investimentos e lembrar de beber água. Gosto de código simples e de coisas que qualquer pessoa consegue instalar e usar.
 
+Também faço automações para tarefas repetitivas, com testes automatizados e código bem documentado.
+
 Participo dos Jovens Cientistas (CFJC). Também trabalho com QGIS e mapeamento.
 
 <details>
@@ -22,6 +24,8 @@ Participo dos Jovens Cientistas (CFJC). Também trabalho com QGIS e mapeamento.
 <br>
 
 I build websites, web apps and programs for Windows and Android. Many of them started as problems I had myself, like tracking investments or remembering to drink water. I like simple code and software anyone can install and use.
+
+I also automate repetitive tasks, with automated tests and well-documented code.
 
 I'm part of the Young Scientists program (CFJC) and I also work with QGIS and mapping.
 
