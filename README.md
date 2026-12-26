@@ -1,66 +1,74 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0e4d64,100:1fa37a&height=190&section=header&text=Davi&fontSize=56&fontColor=e6edf3&animation=fadeIn&fontAlignY=36&desc=Desenvolvedor%20de%20software&descSize=18&descAlignY=58" />
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1200&color=1FA37A&center=true&vCenter=true&width=520&lines=Sites+e+aplica%C3%A7%C3%B5es+web;Automa%C3%A7%C3%A3o+de+tarefas;Programas+para+Windows+e+Android;investMENTA%3A+a%C3%A7%C3%B5es+da+B3+e+dividendos;Python+%C2%B7+C%23+%C2%B7+JavaScript+%C2%B7+C%2B%2B" />
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="arte/cabecalho-escuro.svg">
+  <img src="arte/cabecalho-claro.svg" width="100%" alt="Geoprocessamento, software, automação e pesquisa">
+</picture>
 </p>
 
-<p align="center">
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/csharp/csharp-original.svg" />&nbsp;&nbsp;
-  <img height="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" />
+<p>
+  <img src="arte/s-qgis.svg" height="36" alt="QGIS">
+  <img src="arte/s-python.svg" height="36" alt="Python">
+  <img src="arte/s-typescript.svg" height="36" alt="TypeScript">
+  <img src="arte/s-javascript.svg" height="36" alt="JavaScript">
+  <img src="arte/s-react.svg" height="36" alt="React">
+  <img src="arte/s-fastapi.svg" height="36" alt="FastAPI">
+  <img src="arte/s-postgresql.svg" height="36" alt="PostgreSQL">
+  <img src="arte/s-supabase.svg" height="36" alt="Supabase">
+  <img src="arte/s-git.svg" height="36" alt="Git">
 </p>
 
----
+Faço mapas no QGIS e programas para Windows, Android e web.
 
-Faço sites, aplicações web e programas para Windows e Android. Muitos deles nasceram de problemas que eu mesmo tinha, como acompanhar investimentos e lembrar de beber água. Gosto de código simples e de coisas que qualquer pessoa consegue instalar e usar.
+- **Foco:** geoprocessamento e desenvolvimento de software
+- **Formação:** Engenharia de Software, em andamento
+- **Pesquisa:** Jovens Cientistas (CFJC)
+- **Idiomas:** português e inglês avançado
 
-Também faço automações para tarefas repetitivas, com testes automatizados e código bem documentado.
+## Geoprocessamento
 
-Participo dos Jovens Cientistas (CFJC). Também trabalho com QGIS e mapeamento.
+<img src="arte/geoprocessamento.svg" width="100%" alt="Um mapa que se separa em quatro camadas: relevo, declividade, rios e classes">
 
-<details>
-<summary><b>English</b></summary>
-<br>
+Trabalho no QGIS com mapeamento de paisagens. Classifico e reviso grades de polígonos, confiro pontos no mapa e junto as revisões em uma camada só, em SIRGAS 2000 / UTM.
 
-I build websites, web apps and programs for Windows and Android. Many of them started as problems I had myself, like tracking investments or remembering to drink water. I like simple code and software anyone can install and use.
-
-I also automate repetitive tasks, with automated tests and well-documented code.
-
-I'm part of the Young Scientists program (CFJC) and I also work with QGIS and mapping.
-
-**Projects**
-- **investMENTA**: Windows program to study Brazilian stocks (B3) with a focus on long-term investing and dividends.
-- **Melu**: Android app that reminds you to drink water and stretch.
-
-</details>
+Também escrevo código em Python para automatizar tarefas repetitivas. O mapa desta página é uma demonstração com terreno simulado.
 
 ## Projetos
 
-<p align="center">
-  <a href="https://github.com/DavCodesS/investmenta-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DavCodesS&repo=investmenta-app&theme=transparent&hide_border=true&title_color=1fa37a&text_color=c9d1d9&icon_color=1fa37a" />
-  </a>
-  <a href="https://github.com/DavCodesS/melu-app">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=DavCodesS&repo=melu-app&theme=transparent&hide_border=true&title_color=1fa37a&text_color=c9d1d9&icon_color=1fa37a" />
-  </a>
-</p>
+<a href="https://github.com/DavCodesS/investmenta-app"><img src="arte/investmenta.svg" width="100%" alt="investMENTA: tela com a lista de ações da estratégia BESST"></a>
 
-- **[investMENTA](https://github.com/DavCodesS/investmenta-app)**: programa para Windows que ajuda a estudar ações da B3 com foco em longo prazo e dividendos.
-- **[Melu](https://github.com/DavCodesS/melu-app)**: app Android que lembra de beber água e de alongar.
+**[investMENTA](https://github.com/DavCodesS/investmenta-app)** é um programa gratuito para Windows. Ele reúne cerca de 600 ações da B3, explica cada indicador em palavras simples e calcula sua meta de renda com dividendos. A carteira fica salva só no seu computador.
 
-## Atividade
+[Baixar para Windows](https://github.com/DavCodesS/investmenta-app/releases/latest)
 
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=DavCodesS&show_icons=true&theme=transparent&hide_border=true&title_color=1fa37a&text_color=c9d1d9&icon_color=1fa37a&hide=contribs" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DavCodesS&layout=compact&theme=transparent&hide_border=true&title_color=1fa37a&text_color=c9d1d9" />
-</p>
+<br>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/DavCodesS/DavCodesS/output/github-snake-dark.svg" />
-    <img alt="contribuições" src="https://raw.githubusercontent.com/DavCodesS/DavCodesS/output/github-snake.svg" />
-  </picture>
-</p>
+<a href="https://github.com/DavCodesS/melu-app"><img src="arte/melu.svg" width="100%" alt="Melu: telas de água e de alongamento do app"></a>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1fa37a,50:0e4d64,100:0d1117&height=110&section=footer" />
+**[Melu](https://github.com/DavCodesS/melu-app)** é um app Android para quem trabalha sentado. A personagem avisa a hora da água e faz os alongamentos com você. Não tem conta, anúncio nem rastreamento.
+
+[Baixar para Android](https://github.com/DavCodesS/melu-app/releases/latest)
+
+### Outros projetos
+
+- **[Simulador de eletrossíntese](https://github.com/DavCodesS/simulador-de-eletrossintese)**: Registra experimentos e calcula carga, rendimento e eficiência faradaica. Python.
+- **[Iron Ascent](https://github.com/DavCodesS/iron_ascent)**: App de treino em que cada grupo muscular ganha XP e sobe de rank. Python.
+
+<details>
+<summary><b>Read in English</b></summary>
+<br>
+
+I make maps in QGIS and build programs for Windows, Android and the web.
+
+- **Focus:** geoprocessing and software development
+- **Education:** Software Engineering, in progress
+- **Research:** Young Scientists program (CFJC)
+- **Languages:** Portuguese and advanced English
+
+**Geoprocessing.** I work on landscape mapping in QGIS. I classify and review polygon grids, check points on the map and merge revisions into a single layer, in SIRGAS 2000 / UTM. The map on this page is a demo with simulated terrain.
+
+- **[investMENTA](https://github.com/DavCodesS/investmenta-app)** is a free Windows program. It covers about 600 Brazilian stocks, explains each indicator in plain words and calculates your dividend income goal.
+- **[Melu](https://github.com/DavCodesS/melu-app)** is an Android app for people who work seated. The character tells you when to drink water and stretches with you. No account, ads or tracking.
+- **[Electrosynthesis simulator](https://github.com/DavCodesS/simulador-de-eletrossintese)** records experiments and calculates charge, yield and faradaic efficiency.
+- **[Iron Ascent](https://github.com/DavCodesS/iron_ascent)** is a workout app where each muscle group earns XP and ranks up.
+
+</details>
